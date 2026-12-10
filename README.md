@@ -35,11 +35,12 @@ Reference characteristic curve from the supplied lab record.
 9. Repeat the procedure for another suitable gate current (for example, IG = 1.2 mA) and verify the characteristics.
 8.CIRCUIT DIAGRAM
 
-"C:\Users\acer\Downloads\ED 5.jpeg"
+<img width="1103" height="250" alt="image" src="https://github.com/user-attachments/assets/b5069665-e07c-4943-9c68-983b9f4b70a3" />
 
 9.OUTPUT GRAPH	
-<img width="805" height="205" alt="image" src="https://github.com/user-attachments/assets/c9324115-7360-4128-8be0-91b12d69127f" />
-	
+
+<img width="885" height="230" alt="image" src="https://github.com/user-attachments/assets/e4fde0bd-785c-4c2c-9c52-93d7b9017090" />
+
 11. RESULT
 The V-I characteristics of the SCR have been studied and plotted.
 
